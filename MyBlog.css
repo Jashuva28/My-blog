@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+    background-color: #c5c3c22c;
+    width: 100%;
+}
+*{
+    font-family: "Raleway", sans-serif;
+}
+.navbar{
+    height: auto;
+    text-align: center;
+    padding: 30px 30px;
+}
+.highlight-padding{
+    padding: 4px 8px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    
+}
+.white{
+    background-color: white;
+}
+.container1{
+    /* border: 2px solid red; */
+    margin: 0px auto;
+    width: 97%;
+    display: flex;
+    justify-content: center;
+    
+}
+.card{
+    width: 65%;
+    /* border: 2px solid green; */
+    margin-right:15px;
+}
+.container2{
+    /* border: 2px solid green; */
+    width: 35%;
+    margin-left:15px;
+}
+img{
+    width: 100%;
+}
+.left-page-img{
+    height: 300px;
+}
+.content{
+    width: 96%;
+    margin: 0px auto;
+
+}
+.color{
+    color: rgb(88, 87, 87);
+}
+button{
+    padding: 15px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    border: 1px solid grey;
+    background-color: white;
+    font-family: sans-serif;
+}
+.btn-cmt{
+    display: flex;
+    justify-content: space-between;
+}
+.comment1{
+    background-color: black;
+    color: white;
+    padding: 2px 6px;
+    margin-right: 20px;
+}
+.titleimg{
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+}
+.comment2{
+    background-color: black;
+    border-radius: 50%;
+    padding: 5px 10px;
+    color: white;
+}
+.right-page-img{
+    height: 290px;
+}
+.h2-normal{
+    font-weight: normal;
+}
+.popular-posts{
+    display: flex;
+    align-items: center;
+    line-height: 13px;
+}
+.post-img{
+    /* border: 2px solid red; */
+    width: 50px;
+    height: 50px;
+    /* padding: 10px; */
+    padding-top: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.content-padding{
+    margin-bottom: 0px;
+    padding: 15px 10px;
+    background-color: rgb(253, 233, 233);
+}
+hr{
+    border: 1px solid rgba(183, 182, 182, 0.438);
+}
+.tags{
+    display: flex;
+    gap: 17px 8px;
+    padding: 18px 0px;
+    flex-wrap: wrap;
+    padding-left: 10px;
+}
+.tags span{
+    background-color: rgba(184, 183, 183, 0.363);
+    padding:2px 8px;
+    font-size: smaller;
+    cursor: pointer;
+}
+.shadow{
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+}
+.active-tag{
+    background-color: black !important;
+    color: white;
+    transform: scale(1.2);
+}
+footer{
+
+}
+.foot-btn{
+    padding-left: 20px;
+    background-color: rgb(105, 104, 104);
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.pre-btn{
+    background-color:rgb(71, 70, 70);
+    color: rgba(255, 255, 255, 0.628);
+    padding: 15px 25px;
+    border-color: (71, 70, 70);
+}
+.nxt-btn{
+    background-color: black;
+    border-color: black;
+    color:white;
+    padding: 15px 25px;
+}
+footer p{
+    color: white;
+    text-align: center;
+}
+a{
+    color: white;
+    text-decoration: line-through;
+}
